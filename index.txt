@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MBBS in China</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 id="title">Study MBBS in China</h1>
+  <div>
+    <button onclick="setLanguage('en')">English</button>
+    <button onclick="setLanguage('bn')">বাংলা</button>
+  </div>
+</header>
+
+<section>
+  <h2 id="aboutTitle">Why Study MBBS in China?</h2>
+  <p id="aboutText">
+    China offers world-class medical education with affordable fees.
+  </p>
+</section>
+
+<section>
+  <h2 id="reqTitle">Admission Requirements</h2>
+  <ul id="reqList">
+    <li>SSC & HSC passed</li>
+    <li>Minimum GPA requirement</li>
+    <li>Age 17–25 years</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="processTitle">Admission Process</h2>
+  <ol id="processList">
+    <li>Submit documents</li>
+    <li>Get offer letter</li>
+    <li>Apply for visa</li>
+    <li>Fly to China</li>
+  </ol>
+</section>
+
+<section>
+  <h2 id="contactTitle">Contact Us</h2>
+  <p>
+    📞 WhatsApp: <a href="https://wa.me/880XXXXXXXXXX" target="_blank">Click Here</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 MBBS in China | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
