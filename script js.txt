@@ -1,0 +1,65 @@
+const data = {
+  en: {
+    title: "Study MBBS in China",
+    aboutTitle: "Why Study MBBS in China?",
+    aboutText: "China offers world-class medical education with affordable fees.",
+    reqTitle: "Admission Requirements",
+    reqList: [
+      "SSC & HSC passed",
+      "Minimum GPA requirement",
+      "Age 17–25 years"
+    ],
+    processTitle: "Admission Process",
+    processList: [
+      "Submit documents",
+      "Get offer letter",
+      "Apply for visa",
+      "Fly to China"
+    ],
+    contactTitle: "Contact Us"
+  },
+  bn: {
+    title: "চীনে MBBS পড়াশোনা",
+    aboutTitle: "চীনে MBBS কেন পড়বেন?",
+    aboutText: "চীন সাশ্রয়ী খরচে বিশ্বমানের মেডিকেল শিক্ষা প্রদান করে।",
+    reqTitle: "ভর্তির যোগ্যতা",
+    reqList: [
+      "SSC ও HSC পাশ",
+      "ন্যূনতম GPA প্রয়োজন",
+      "বয়স ১৭–২৫ বছর"
+    ],
+    processTitle: "ভর্তির ধাপসমূহ",
+    processList: [
+      "ডকুমেন্ট জমা",
+      "অফার লেটার",
+      "ভিসা আবেদন",
+      "চীনে যাত্রা"
+    ],
+    contactTitle: "যোগাযোগ"
+  }
+};
+
+function setLanguage(lang) {
+  document.getElementById("title").innerText = data[lang].title;
+  document.getElementById("aboutTitle").innerText = data[lang].aboutTitle;
+  document.getElementById("aboutText").innerText = data[lang].aboutText;
+  document.getElementById("reqTitle").innerText = data[lang].reqTitle;
+  document.getElementById("processTitle").innerText = data[lang].processTitle;
+  document.getElementById("contactTitle").innerText = data[lang].contactTitle;
+
+  const reqList = document.getElementById("reqList");
+  reqList.innerHTML = "";
+  data[lang].reqList.forEach(item => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    reqList.appendChild(li);
+  });
+
+  const processList = document.getElementById("processList");
+  processList.innerHTML = "";
+  data[lang].processList.forEach(item => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    processList.appendChild(li);
+  });
+}
